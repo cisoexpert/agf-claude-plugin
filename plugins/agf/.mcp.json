@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "agf": {
+      "type": "http",
+      "url": "https://mcp.agfcontrols.com/mcp"
+    }
+  }
+}

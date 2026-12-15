@@ -1,0 +1,23 @@
+name: validate
+on:
+  pull_request:
+  push:
+    branches: [main]
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: JSON files parse
+        run: for f in .claude-plugin/marketplace.json plugins/agf/.claude-plugin/plugin.json plugins/agf/.mcp.json; do python3 -m json.tool "$f" > /dev/null && echo "ok $f"; done
+      - name: Versions match
+        run: |
+          a=$(python3 -c 'import json;print(json.load(open(".claude-plugin/marketplace.json"))["plugins"][0]["version"])')
+          b=$(python3 -c 'import json;print(json.load(open("plugins/agf/.claude-plugin/plugin.json"))["version"])')
+          test "$a" = "$b" || { echo "marketplace $a != plugin $b"; exit 1; }
+      - name: Server answers tools/list with 6 tools
+        run: |
+          n=$(curl -sf -m 20 -X POST https://mcp.agfcontrols.com/mcp \
+            -H 'Content-Type: application/json' -H 'Accept: application/json, text/event-stream' \
+            -d '{"jsonrpc":"2.0","id":1,"method":"tools/list"}' | python3 -c 'import sys,json;print(len(json.load(sys.stdin)["result"]["tools"]))')
+          echo "tools: $n"; test "$n" -ge 6

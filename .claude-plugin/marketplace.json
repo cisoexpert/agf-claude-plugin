@@ -1,0 +1,20 @@
+{
+  "name": "agf-controls",
+  "owner": {
+    "name": "CISO Expert",
+    "email": "license@cisoexpert.com"
+  },
+  "metadata": {
+    "description": "Agent Governance Framework (AGF) tools for Claude Code"
+  },
+  "plugins": [
+    {
+      "name": "agf",
+      "source": "./plugins/agf",
+      "description": "Look up Agent Governance Framework (AGF) controls, baselines and relationships from the read-only server at mcp.agfcontrols.com.",
+      "version": "1.1.0",
+      "homepage": "https://cisoexpert.com/frameworks/agent-governance",
+      "keywords": ["agf", "ai-governance", "agents", "security", "controls", "compliance"]
+    }
+  ]
+}
