@@ -1,14 +1,14 @@
 {
   "name": "agf",
   "description": "Look up Agent Governance Framework (AGF) controls, baselines and relationships from the read-only server at mcp.agfcontrols.com.",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "author": {
     "name": "CISO Expert",
     "email": "license@cisoexpert.com",
     "url": "https://cisoexpert.com"
   },
   "homepage": "https://cisoexpert.com/frameworks/agent-governance",
-  "repository": "https://github.com/davidmoneil/agf-claude-plugin",
+  "repository": "https://github.com/cisoexpert/agf-claude-plugin",
   "keywords": [
     "agf",
     "ai-governance",
@@ -18,5 +18,6 @@
     "compliance"
   ],
   "license": "MIT",
-  "privacyPolicyUrl": "https://github.com/davidmoneil/agf-claude-plugin#privacy"
+  "privacyPolicyUrl": "https://cisoexpert.com/frameworks/agent-governance/license/mcp",
+  "icon": ".claude-plugin/icon.png"
 }

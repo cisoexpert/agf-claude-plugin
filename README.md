@@ -5,13 +5,13 @@ Look up the **CISO Expert Agent Governance Framework (AGF)** from inside Claude 
 ## Install
 
 ```
-/plugin install agf --marketplace davidmoneil/agf-claude-plugin
+/plugin install agf --marketplace cisoexpert/agf-claude-plugin
 ```
 
 On older Claude Code versions:
 
 ```
-/plugin marketplace add davidmoneil/agf-claude-plugin
+/plugin marketplace add cisoexpert/agf-claude-plugin
 /plugin install agf@agf-controls
 ```
 
@@ -44,8 +44,12 @@ All tools are read-only.
 
 ## Privacy
 
-The server logs each call (tool name, arguments shortened to 200 characters, timing, errors) to count use and spot misuse. It doesn't store IP addresses; the source is a salted hash. Don't put confidential information in queries.
+The server logs each call (tool name, arguments shortened to 200 characters, timing, errors) to count use and spot misuse. For normal calls it doesn't store your IP address; the source is a salted hash. Calls that look like attacks (prompt injection, unknown tools, malformed or oversized requests) keep the IP address for up to 90 days and may be shared as threat indicators. Don't put confidential information in queries. Full details: https://cisoexpert.com/frameworks/agent-governance/license/mcp
 
 ## Licence and support
 
-AGF content is © 2026 David O'Neil (CISO Expert). The licence is printed on every response and published at https://cisoexpert.com/frameworks/agent-governance. Questions: license@cisoexpert.com.
+- **Plugin files** in this repository: MIT (see `LICENSE`), except the icon.
+- **AGF content** served by the server: © 2026 David O'Neil (CISO Expert), under the AGF Community License 1.0. The licence is printed on every response and published at https://cisoexpert.com/frameworks/agent-governance/license.
+- **Names and icon:** "AGF", "CISO Expert Agent Governance Framework", "CISO Expert" and the AGF icon are not covered by the MIT licence. Their use is governed by the AGF trademark policy: https://cisoexpert.com/frameworks/agent-governance/license/trademarks
+
+Questions: license@cisoexpert.com.
