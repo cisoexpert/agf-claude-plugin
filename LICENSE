@@ -4,7 +4,11 @@ Copyright (c) 2026 David O'Neil (CISO Expert)
 
 This licence covers the plugin files in this repository only. The Agent
 Governance Framework (AGF) content served by mcp.agfcontrols.com is licensed
-separately; see https://cisoexpert.com/frameworks/agent-governance.
+separately under the AGF Community License 1.0; see
+https://cisoexpert.com/frameworks/agent-governance/license. The AGF icon
+(plugins/agf/.claude-plugin/icon.png) and the names "AGF", "CISO Expert Agent
+Governance Framework" and "CISO Expert" are not licensed under these terms;
+see https://cisoexpert.com/frameworks/agent-governance/license/trademarks.
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal

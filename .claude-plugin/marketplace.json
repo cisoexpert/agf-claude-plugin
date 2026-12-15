@@ -12,7 +12,7 @@
       "name": "agf",
       "source": "./plugins/agf",
       "description": "Look up Agent Governance Framework (AGF) controls, baselines and relationships from the read-only server at mcp.agfcontrols.com.",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "homepage": "https://cisoexpert.com/frameworks/agent-governance",
       "keywords": ["agf", "ai-governance", "agents", "security", "controls", "compliance"]
     }
