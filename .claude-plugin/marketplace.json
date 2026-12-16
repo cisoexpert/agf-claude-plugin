@@ -5,16 +5,30 @@
     "email": "license@cisoexpert.com"
   },
   "metadata": {
-    "description": "Agent Governance Framework (AGF) tools for Claude Code"
+    "description": "Agentic AI security controls: Agent Governance Framework (AGF) tools for Claude"
   },
   "plugins": [
     {
       "name": "agf",
+      "displayName": "AGF: AI Agent Governance Controls",
       "source": "./plugins/agf",
-      "description": "Look up Agent Governance Framework (AGF) controls, baselines and relationships from the read-only server at mcp.agfcontrols.com.",
-      "version": "1.1.1",
+      "description": "Security controls for agentic AI: search the Agent Governance Framework (AGF) for controls that govern AI agents (approval, access, runtime, data leaving the agent, human oversight and kill switches), with Low, Moderate and High baselines, from the read-only server at mcp.agfcontrols.com.",
+      "version": "1.1.2",
       "homepage": "https://cisoexpert.com/frameworks/agent-governance",
-      "keywords": ["agf", "ai-governance", "agents", "security", "controls", "compliance"]
+      "keywords": [
+        "agf",
+        "agentic-ai",
+        "ai-agents",
+        "agent-security",
+        "ai-governance",
+        "ai-security",
+        "agentic-controls",
+        "security-controls",
+        "compliance",
+        "grc",
+        "risk-management",
+        "mcp"
+      ]
     }
   ]
 }

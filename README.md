@@ -1,8 +1,8 @@
-# AGF controls for Claude Code
+# AGF: security controls for AI agents (agentic AI governance)
 
 <img src="plugins/agf/.claude-plugin/icon.png" alt="AGF icon" width="96" align="right">
 
-Look up the **CISO Expert Agent Governance Framework (AGF)** from inside Claude Code: controls, baselines and how controls relate. The plugin connects Claude to the read-only server at `https://mcp.agfcontrols.com/mcp`. Nothing is installed locally, and the server has no write tools.
+Securing or governing **AI agents**? Look up the **CISO Expert Agent Governance Framework (AGF)**, a control set built for agentic AI, from inside Claude: controls, baselines and how controls relate. The plugin connects Claude to the read-only server at `https://mcp.agfcontrols.com/mcp`. Nothing is installed locally, and the server has no write tools.
 
 **What is AGF?** A framework of controls (free for internal use) for governing AI agents: who approved them, what they can reach, where they run, what leaves them, and how people see and stop them. It is organised into six functions (Govern, The agent, Access, Environment, Effects, Oversight) with Low, Moderate and High baselines. Read it at https://cisoexpert.com/frameworks/agent-governance.
 
