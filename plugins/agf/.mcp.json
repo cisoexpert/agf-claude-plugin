@@ -2,7 +2,7 @@
   "mcpServers": {
     "agf": {
       "type": "http",
-      "url": "https://mcp.agfcontrols.com/mcp"
+      "url": "https://mcp.agfcontrols.com/plugin"
     }
   }
 }
