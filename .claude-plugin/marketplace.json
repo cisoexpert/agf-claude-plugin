@@ -1,5 +1,5 @@
 {
-  "name": "agf-controls",
+  "name": "cisoexpert",
   "owner": {
     "name": "CISO Expert",
     "email": "license@cisoexpert.com"
@@ -9,11 +9,11 @@
   },
   "plugins": [
     {
-      "name": "agf",
+      "name": "agf-controls",
       "displayName": "AGF: AI Agent Governance Controls",
       "source": "./plugins/agf",
       "description": "Security controls for agentic AI: search the Agent Governance Framework (AGF) for controls that govern AI agents (approval, access, runtime, data leaving the agent, human oversight and kill switches), with Low, Moderate and High baselines, from the read-only server at mcp.agfcontrols.com.",
-      "version": "1.1.2",
+      "version": "1.2.0",
       "homepage": "https://cisoexpert.com/frameworks/agent-governance",
       "keywords": [
         "agf",
