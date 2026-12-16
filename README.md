@@ -11,14 +11,14 @@ Securing or governing **AI agents**? Look up the **CISO Expert Agent Governance 
 ## Install
 
 ```
-/plugin install agf --marketplace cisoexpert/agf-claude-plugin
+/plugin install agf-controls --marketplace cisoexpert/agf-claude-plugin
 ```
 
 On older Claude Code versions:
 
 ```
 /plugin marketplace add cisoexpert/agf-claude-plugin
-/plugin install agf@agf-controls
+/plugin install agf-controls@cisoexpert
 ```
 
 Without the plugin, add the server directly:
